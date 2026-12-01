@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 672" role="img" aria-label="B 托管型实时扣款：授权时扣住托管的 U，结算资金另有安排" font-size="13" width="760" height="672" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="672" fill="#ffffff"/>
+  <defs>
+    <marker id="mb-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <marker id="mb-arrow-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2b7bd6"/>
+    </marker>
+    <linearGradient id="mb-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="mb-g-hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="36" font-size="17" font-weight="700" fill="#1c1d1f">B 托管型实时扣款：授权时扣住托管的 U，结算资金另有安排</text>
+  <text x="24" y="60" font-size="12" fill="#5d6066">代表产品：Bybit、Bitget（已停止新申请）、RedotPay · 备付金与补仓是一种可能安排（架构推断），各产品未公开</text>
+  <g stroke="#e1dfd9" stroke-width="1">
+    <line x1="24" y1="108" x2="736" y2="108"/>
+    <line x1="24" y1="508" x2="736" y2="508"/>
+    <line x1="271.5" y1="84" x2="271.5" y2="508" stroke-dasharray="3 4"/>
+    <line x1="426.5" y1="84" x2="426.5" y2="508" stroke-dasharray="3 4"/>
+    <line x1="581.5" y1="84" x2="581.5" y2="508" stroke-dasharray="3 4"/>
+  </g>
+  <g font-size="12.5" font-weight="700" text-anchor="middle" fill="#1c1d1f">
+    <text x="194" y="99">事先</text>
+    <text x="349" y="99">刷卡 · 授权</text>
+    <text x="504" y="99">结算</text>
+    <text x="659" y="99">结算之后 · 架构推断</text>
+  </g>
+  <g font-size="12.5" font-weight="700" fill="#1c1d1f">
+    <text x="24" y="152">Bob（用户）</text>
+    <text x="24" y="232">平台 · 项目方</text>
+    <text x="24" y="312">发卡机构</text>
+    <text x="24" y="392">卡组织</text>
+    <text x="24" y="472">收单 · 商户</text>
+  </g>
+  <g>
+    <g>
+      <rect x="126" y="128" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="124" y="126" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="194" y="145" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">充值 USDT</text>
+    <text x="194" y="162" text-anchor="middle" font-size="11.5" fill="#5d6066">转入交易所</text>
+  </g>
+  <g>
+    <g>
+      <rect x="126" y="208" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="124" y="206" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="194" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">平台托管 USDT</text>
+    <text x="194" y="242" text-anchor="middle" font-size="11.5" fill="#5d6066">余额是对平台的债权</text>
+  </g>
+  <g>
+    <g>
+      <rect x="126" y="288" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="124" y="286" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="194" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">美元备付金</text>
+    <text x="194" y="322" text-anchor="middle" font-size="11.5" fill="#5d6066">一种安排 · 架构推断</text>
+  </g>
+  <g>
+    <g>
+      <rect x="281" y="368" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="279" y="366" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="349" y="385" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">转来授权请求</text>
+    <text x="349" y="402" text-anchor="middle" font-size="11.5" fill="#5d6066">100 美元</text>
+  </g>
+  <g>
+    <g>
+      <rect x="281" y="288" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="279" y="286" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="349" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">JIT 回调平台</text>
+    <text x="349" y="322" text-anchor="middle" font-size="11.5" fill="#5d6066">处理商转发</text>
+  </g>
+  <g>
+    <g>
+      <rect x="281" y="208" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0"/>
+      <rect x="279" y="206" width="140" height="44" rx="10" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="5 4"/>
+    </g>
+    <text x="349" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">扣住 100 U</text>
+    <text x="349" y="242" text-anchor="middle" font-size="11.5" fill="#5d6066">冻结，或当场换法币</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="288" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="286" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="504" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">付出 100 美元</text>
+    <text x="504" y="322" text-anchor="middle" font-size="11.5" fill="#5d6066">动用备付金（推断）</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="368" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="366" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="504" y="385" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">VISA 结算</text>
+    <text x="504" y="402" text-anchor="middle" font-size="11.5" fill="#5d6066">例：周二</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="448" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="446" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="504" y="465" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">收到 100 美元</text>
+    <text x="504" y="482" text-anchor="middle" font-size="11.5" fill="#5d6066">经收单行</text>
+  </g>
+  <g>
+    <g>
+      <rect x="591" y="208" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="589" y="206" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="659" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">补仓 100 美元</text>
+    <text x="659" y="242" text-anchor="middle" font-size="11.5" fill="#5d6066">卖 U 或用已换法币</text>
+  </g>
+  <g>
+    <g>
+      <rect x="591" y="288" width="140" height="44" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="589" y="286" width="140" height="44" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
+    </g>
+    <text x="659" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1d1f">备付金补回</text>
+    <text x="659" y="322" text-anchor="middle" font-size="11.5" fill="#5d6066">回到原水位</text>
+  </g>
+  <g>
+    <path d="M194 171V204" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#mb-arrow)"/>
+    <path d="M349 365V332" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#mb-arrow-i)"/>
+    <path d="M349 285V252" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#mb-arrow-i)"/>
+    <path d="M504 331V364" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#mb-arrow)"/>
+    <path d="M504 411V444" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#mb-arrow)"/>
+    <path d="M659 251V284" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#mb-arrow)"/>
+  </g>
+  <g>
+    <circle cx="179" cy="188" r="8.5" fill="#e96a35" fill-opacity="0.14" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="179" y="192" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="203" y="192" font-size="11.5" font-weight="700" fill="#1c1d1f">USDT</text>
+    <circle cx="334" cy="348" r="8.5" fill="#2b7bd6" fill-opacity="0.14" stroke="#2b7bd6" stroke-width="1.25"/>
+    <text x="334" y="352" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="358" y="352" font-size="11.5" font-weight="700" fill="#1c1d1f">授权</text>
+    <circle cx="334" cy="268" r="8.5" fill="#2b7bd6" fill-opacity="0.14" stroke="#2b7bd6" stroke-width="1.25"/>
+    <text x="334" y="272" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="358" y="272" font-size="11.5" font-weight="700" fill="#1c1d1f">回调</text>
+    <circle cx="489" cy="348" r="8.5" fill="#e96a35" fill-opacity="0.14" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="489" y="352" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="513" y="352" font-size="11.5" font-weight="700" fill="#1c1d1f">100 美元</text>
+    <circle cx="489" cy="428" r="8.5" fill="#e96a35" fill-opacity="0.14" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="489" y="432" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="513" y="432" font-size="11.5" font-weight="700" fill="#1c1d1f">100 美元</text>
+    <circle cx="644" cy="268" r="8.5" fill="#e96a35" fill-opacity="0.14" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="644" y="272" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="668" y="272" font-size="11.5" font-weight="700" fill="#1c1d1f">100 美元</text>
+  </g>
+  <g>
+    <g>
+      <rect x="26" y="530" width="228" height="64" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="24" y="528" width="228" height="64" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="38" y="548" font-size="11.5" fill="#5d6066">资产控制权</text>
+    <text x="38" y="568" font-size="13" font-weight="700" fill="#1c1d1f">授权时被平台扣住</text>
+    <text x="38" y="584" font-size="11.5" fill="#5d6066">U 被冻结，Bob 已不能动</text>
+    <g>
+      <rect x="268" y="530" width="228" height="64" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="266" y="528" width="228" height="64" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="280" y="548" font-size="11.5" fill="#5d6066">资金可用性</text>
+    <text x="280" y="568" font-size="13" font-weight="700" fill="#1c1d1f">看产品</text>
+    <text x="280" y="584" font-size="11.5" fill="#5d6066">授权时换汇，或事后卖 U</text>
+    <g>
+      <rect x="510" y="530" width="228" height="64" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="508" y="528" width="228" height="64" rx="10" fill="url(#mb-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="522" y="548" font-size="11.5" fill="#5d6066">垫资敞口</text>
+    <text x="522" y="568" font-size="13" font-weight="700" fill="#1c1d1f">备付金（推断）</text>
+    <text x="522" y="584" font-size="11.5" fill="#5d6066">从结算付款垫到补仓为止</text>
+  </g>
+  <text x="24" y="620" font-size="12.5" fill="#5d6066">用户侧已公开：授权时冻结或换汇；发卡侧怎么备结算资金，各产品都未公开</text>
+  <g>
+    <path d="M24 648H52" fill="none" stroke="#e96a35" stroke-width="2"/>
+    <text x="60" y="652" font-size="11.5" fill="#5d6066">资金转移</text>
+    <path d="M128 648H156" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="164" y="652" font-size="11.5" fill="#5d6066">信息：报文、回调</text>
+    <rect x="290" y="641" width="28" height="14" rx="4" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="326" y="652" font-size="11.5" fill="#5d6066">虚线框 = 授权、冻结，钱未动</text>
+  </g>
+</svg>

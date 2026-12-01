@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 416" role="img" aria-label="U 卡项目方不是卡组织会员，靠 BIN Sponsor 接入卡组织" font-size="13" width="760" height="416" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="416" fill="#ffffff"/>
+  <defs>
+    <marker id="ic-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="ic-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="36" font-size="17" font-weight="700" fill="#1c1d1f">U 卡项目方不是卡组织会员，靠 BIN Sponsor 接入卡组织</text>
+  <text x="24" y="60" font-size="12" fill="#5d6066">例：Bob 在交易所 App 申请的 VISA 卡，背面印着「issued by X 公司」；橙色箭头 = 一笔消费的钱往哪走</text>
+  <g>
+    <rect x="161" y="104" width="287" height="120" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <text x="169" y="96" font-size="13" font-weight="700" fill="#1c1d1f">传统发卡行的职责，拆给这两家</text>
+  </g>
+  <g>
+    <rect x="24" y="252" width="712" height="116" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <text x="40" y="276" font-size="13" font-weight="700" fill="#1c1d1f">4 类配套服务</text>
+  </g>
+  <g>
+    <path d="M229 208V252" fill="none" stroke="#b9b6ad" stroke-width="1.25"/>
+    <circle cx="229" cy="252" r="3.5" fill="#b9b6ad"/>
+    <text x="239" y="242" font-size="11.5" fill="#5d6066">项目方采购或自建</text>
+  </g>
+  <g>
+    <path d="M134 164H172" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ic-arrow)"/>
+    <path d="M285 164H323" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ic-arrow)"/>
+    <path d="M436 164H474" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ic-arrow)"/>
+    <path d="M587 164H625" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ic-arrow)"/>
+  </g>
+  <g font-size="11.5" font-weight="700" text-anchor="middle" fill="#1c1d1f">
+    <text x="153.5" y="155">USDT</text>
+    <text x="304.5" y="155">美元</text>
+    <text x="455.5" y="155">美元</text>
+    <text x="606.5" y="155">美元</text>
+  </g>
+  <g>
+    <g>
+      <rect x="26" y="122" width="108" height="88" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="24" y="120" width="108" height="88" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="78" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">用户</text>
+    <text x="78" y="172" text-anchor="middle" font-size="11.5" fill="#5d6066">持有 USDT</text>
+    <text x="78" y="190" text-anchor="middle" font-size="11.5" fill="#5d6066">例：Bob</text>
+  </g>
+  <g>
+    <g>
+      <rect x="177" y="122" width="108" height="88" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="175" y="120" width="108" height="88" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="229" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">U 卡项目方</text>
+    <text x="229" y="172" text-anchor="middle" font-size="11.5" fill="#5d6066">管用户和换汇</text>
+    <text x="229" y="190" text-anchor="middle" font-size="11.5" fill="#5d6066">例：交易所</text>
+  </g>
+  <g>
+    <g>
+      <rect x="328" y="122" width="108" height="88" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="326" y="120" width="108" height="88" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="380" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">BIN Sponsor</text>
+    <text x="380" y="172" text-anchor="middle" font-size="11.5" fill="#5d6066">持牌发卡机构</text>
+    <text x="380" y="190" text-anchor="middle" font-size="11.5" fill="#5d6066">例：X 公司</text>
+  </g>
+  <g>
+    <g>
+      <rect x="479" y="122" width="108" height="88" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="477" y="120" width="108" height="88" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="531" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">卡组织</text>
+    <text x="531" y="172" text-anchor="middle" font-size="11.5" fill="#5d6066">VISA / 万事达</text>
+    <text x="531" y="190" text-anchor="middle" font-size="11.5" fill="#5d6066">只和会员结算</text>
+  </g>
+  <g>
+    <g>
+      <rect x="630" y="122" width="108" height="88" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="628" y="120" width="108" height="88" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="682" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">收单与商户</text>
+    <text x="682" y="172" text-anchor="middle" font-size="11.5" fill="#5d6066">与传统卡相同</text>
+    <text x="682" y="190" text-anchor="middle" font-size="11.5" fill="#5d6066">通常收法币</text>
+  </g>
+  <g>
+    <g>
+      <rect x="42" y="292" width="158" height="60" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="40" y="290" width="158" height="60" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="119" y="316" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">稳定币发行方</text>
+    <text x="119" y="336" text-anchor="middle" font-size="11.5" fill="#5d6066">Tether、Circle 等</text>
+  </g>
+  <g>
+    <g>
+      <rect x="216" y="292" width="158" height="60" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="214" y="290" width="158" height="60" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="293" y="316" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">OTC / 流动性商</text>
+    <text x="293" y="336" text-anchor="middle" font-size="11.5" fill="#5d6066">U 与法币互换</text>
+  </g>
+  <g>
+    <g>
+      <rect x="390" y="292" width="158" height="60" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="388" y="290" width="158" height="60" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="467" y="316" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">托管与钱包</text>
+    <text x="467" y="336" text-anchor="middle" font-size="11.5" fill="#5d6066">托管钱包或智能合约</text>
+  </g>
+  <g>
+    <g>
+      <rect x="564" y="292" width="158" height="60" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="562" y="290" width="158" height="60" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="641" y="316" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c1d1f">发卡处理商</text>
+    <text x="641" y="336" text-anchor="middle" font-size="11.5" fill="#5d6066">实时授权与账务</text>
+  </g>
+  <text x="24" y="398" font-size="12.5" fill="#5d6066">卡组织只认 BIN Sponsor：牌照、BIN 和最终责任在它；用户、App、KYC 和换汇在项目方</text>
+</svg>
